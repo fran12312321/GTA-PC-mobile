@@ -1,0 +1,10 @@
+{
+  "appId": "com.paradisecity.gta3d",
+  "appName": "GTA Paradise City 3D",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#07090e"
+  }
+}
